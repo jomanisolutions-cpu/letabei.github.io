@@ -1,40 +1,40 @@
-# Privacy Policy for Leta Bei
+Privacy Policy for Leta Bei
 
-**Effective Date:** December 20, 2026  
-**Package Name:** `com.aistudio.letabei.qmzkwx`  
-**Contact:** jomanisolutions@gmail.com
+Effective Date:** December 20, 2026  
+Package Name:** `com.aistudio.letabei.qmzkwx`  
+Contact:** jomanisolutions@gmail.com
 
-## 1. Overview
+1. Overview
 Leta Bei ("Bring the Price") is a crowdsourced retail price-comparison app for everyday commodities in Kenya. This Privacy Policy explains what information we collect, how it is used, how it is protected, and your rights under applicable laws including Kenya's Data Protection Act, 2019.
 
-## 2. Information We Collect
-- **Account Information:** When you sign in with Google, we receive your Firebase user ID and verified email address to authenticate your account.
-- **Profile & Residence Preferences:** The display username, Kenyan county, and town of residence that you choose during onboarding or update in your profile.
-- **Crowdsourced Price Reports:** Product name, manufacturer/brand, size/weight/volume, category, store name, store county and town, price in KES, server timestamp, and your display username.
-- **Saved Watchlist:** Commodity-store listings you bookmark for price tracking.
-- **Device Permissions:** Leta Bei only requests the standard `INTERNET` permission. We do not collect GPS location, contacts, camera, photos, SMS, or call logs.
+2. Information We Collect
+Account Information: When you sign in with Google, we receive your Firebase user ID and verified email address to authenticate your account.
+Profile & Residence Preferences:** The display username, Kenyan county, and town of residence that you choose during onboarding or update in your profile.
+Crowdsourced Price Reports:** Product name, manufacturer/brand, size/weight/volume, category, store name, store county and town, price in KES, server timestamp, and your display username.
+Saved Watchlist: Commodity-store listings you bookmark for price tracking.
+Device Permissions: Leta Bei only requests the standard `INTERNET` permission. We do not collect GPS location, contacts, camera, photos, SMS, or call logs.
 
-## 3. How We Use Your Information
+3. How We Use Your Information
 - Authenticate your session securely with Google Sign-In and Firebase Authentication.
 - Personalize your Home and Explore feeds by prioritizing prices closest to your selected county and town.
 - Display shared community prices and maintain an accurate, chronological Price History log when prices change.
 - Sync your watched items and submission count across sessions.
 
-## 4. What Is Public vs. Private
-- **Private to You:** Your email address, account profile document, and saved watchlist are protected by strict Firestore security rules so only your signed-in account can read or modify them.
-- **Visible to Signed-In Users:** Price reports you submit—along with store location, timestamp, and your display username—are visible to other signed-in Leta Bei users to power price comparisons and price history charts.
+4. What Is Public vs. Private
+- Private to You:** Your email address, account profile document, and saved watchlist are protected by strict Firestore security rules so only your signed-in account can read or modify them.
+- Visible to Signed-In Users: Price reports you submit—along with store location, timestamp, and your display username—are visible to other signed-in Leta Bei users to power price comparisons and price history charts.
 
-## 5. Third-Party Services & Advertising
+5. Third-Party Services & Advertising
 Leta Bei uses Google Firebase (Authentication and Cloud Firestore) for sign-in and cloud database storage, and Android Credential Manager for Google Sign-In. We do not sell your personal data, and the app does not include third-party advertising SDKs or ad tracking.
 
-## 6. Data Security & Retention
+6. Data Security & Retention
 All data is transmitted over encrypted HTTPS/TLS connections and stored in Google Cloud Firestore with per-user access controls. Your profile and watchlist are retained while your account is active. Historical price records are stored as an immutable log to preserve reliable market price trends.
 
-## 7. Your Choices & Account Deletion
+7. Your Choices & Account Deletion
 You can update your display username, county, and town at any time from **Profile → Edit Residence**, remove saved items from your Watchlist, and sign out from **Profile → Sign Out**. To request deletion of your account and private profile data, email **jomanisolutions@gmail.com**.
 
-## 8. Children's Privacy
+8. Children's Privacy
 Leta Bei is intended for general audiences shopping for household goods and is not directed at children under 13.
 
-## 9. Updates to This Policy
+9. Updates to This Policy
 We may update this Privacy Policy as new features are introduced. Changes will be reflected here with an updated effective date.
